@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Fine Details</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2>Fine Details</h2>
+
+    <form th:action="@{/fine/details}" method="post">
+
+        <input type="number"
+               name="fineId"
+               class="form-control mb-3"
+               placeholder="Fine ID">
+
+        <button class="btn btn-success">
+            Get Details
+        </button>
+
+        <a th:href="@{/fine}" class="btn btn-dark mt-2">Back</a>
+
+    </form>
+
+    <div class="card mt-4"
+         th:if="${fine != null}">
+
+        <div class="card-body">
+
+            <p>
+                Fine ID :
+                <span th:text="${fine.fineId}"></span>
+            </p>
+
+            <p>
+                Member ID :
+                <span th:text="${fine.memberId}"></span>
+            </p>
+
+            <p>
+                Book ID :
+                <span th:text="${fine.bookId}"></span>
+            </p>
+
+            <p>
+                Overdue Days :
+                <span th:text="${fine.overdueDays}"></span>
+            </p>
+
+            <p>
+                Fine Amount :
+                <span th:text="${fine.fineAmount}"></span>
+            </p>
+
+            <p>
+                Payment Status :
+                <span th:text="${fine.paymentStatus}"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

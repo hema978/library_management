@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Management</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2 class="text-center">Book Catalog & Inventory Management</h2>
+
+    <div class="d-grid gap-3 mt-4">
+
+        <a th:href="@{/books/add}" class="btn btn-primary">
+            Add Book
+        </a>
+
+        <a th:href="@{/books/update}" class="btn btn-warning">
+            Update Book
+        </a>
+
+        <a th:href="@{/books/search}" class="btn btn-success">
+            Search Books
+        </a>
+
+        <a th:href="@{/books/details}" class="btn btn-info">
+            Get Book Details
+        </a>
+
+        <a th:href="@{/books/list}" class="btn btn-secondary">
+            View All Books
+        </a>
+
+        <a th:href="@{/}" class="btn btn-dark">
+            Back To Home
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
