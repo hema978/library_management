@@ -69,5 +69,6 @@ public class BookController {
     public String updateBook(@ModelAttribute Book book) {
         bookService.updateBook(book.getBookId(), book);
         return "redirect:/books/list";
+//        bghfhgjhckcmsc
     }
 }
